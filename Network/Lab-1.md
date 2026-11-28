@@ -46,4 +46,4 @@ Packet #2
 
 ## Summary
 
-Paket berhasil terkirim dan mendapatkan balasan pada paket nomor 2, menandakan koneksi internet aktif
+Succesfully captured and inspect the request and reply packets from running `ping 8.8.8.8` and confirming a working two-way connection.
