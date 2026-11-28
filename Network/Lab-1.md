@@ -39,7 +39,10 @@ Tools: terminal, wireshark
 ## Screenshot
 
 ![Wireshark ICMP](./Pictures/Screenshot-packet-1-request.png)
+Packet #1
+
 ![Wireshark ICMP](./Pictures/Screenshot-packet-2-reply.png)
+Packet #2
 
 ## Summary
 
